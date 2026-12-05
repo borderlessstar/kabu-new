@@ -50,7 +50,7 @@
 - **下げ波乱に逆行した医薬品株 - 早見雄二郎** _(早見雄二郎)_
   https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxNUJOMENwOW54ZktEdDlPMkZxSzNvMHM0d0RZTUd4NkNaT1FhbEZyZFFuRTJLWVo5SmJrNHkwUDNXaWRDLXRMYlk1b0ZDZlZ1?oc=5
 
-## 半導体 関連株（4件）
+## 半導体 関連株（5件）
 
 - **日経平均は反落、半導体関連株の一角に買いも利益確定売り優勢／ランチタイムコメント - 株探** _(株探)_
   https://news.google.com/rss/articles/CBMiUkFVX3lxTE83SjJaM0VxLXdyczJiQzIyLUF2cEJNb3dMdmZqUjJ4blFfZEpKQlI3Y3N5QUFpLTltZ21qYm44SnFmd1NkNHBWeFNZZEd3ekYwcFE?oc=5
@@ -60,6 +60,8 @@
   https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKeXhrZEpBME1KeHlvZTl4Vm5PTTA5UmpZVjhOeTQtSlJ4ejlnTm85SXpONjRwZmxoWm1WV3lRTHJzOE4wQ0JBNVJteGRPc1pVYUpHanUyM1YzQThGMC1NU0d0UQ?oc=5
 - **バンダイナムコHD株が下げ幅縮小 AI・半導体株から資金シフト - 日本経済新聞** _(日本経済新聞)_
   https://news.google.com/rss/articles/CBMibEFVX3lxTE5ialhVc3JnTXlxVk9CZVJTSXJtRGQ1VU1ZVDFEZ3EzbWppNjFnY1FrTWVIV0ZTblEtcnROZkxGQlM3S1BCb1UzSEV3UFFBdjZrR24wUG1leGdheDBwT2Q4YS1MLWVXU2xyNy1aYQ?oc=5
+- **【村瀬智一が斬る！深層マーケット】FOMC・米CPIを控え、AI・半導体関連の押し目を見極めへ - 株探** _(株探)_
+  https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFcUtYbUhIcEttY1VuUktuMndlbzgxNVRDQmI0d1lUaFM3S25zSlNraWN4ZWpjczhYWl9TTzZET0VTNmtsZi1fa001WVFPVkRFTi1Rc1M3cWg4djY1WWkybg?oc=5
 
 ## AI 関連 日本株（4件）
 
@@ -85,12 +87,14 @@
 - **京王電鉄、ランサムウェア被害などで通期業績予想を下方修正 営業収益30億円・営業利益20億円減、京王プレッソインの宿泊収入に影響|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ** _(合同会社ロケットボーイズ)_
   https://news.google.com/rss/articles/CBMiogFBVV95cUxPSG84eHpCc3p3OXk0bVZHZEpUaUxVU19ackwtOTc2dlQtQzZJU0tJeV9aN2V6VklpUU55SG1OdVlkNEd3Rjk3ZG9UZXRrZjl0OVpXMFBtaEFrS25KWmVmZi04a2JZcGtOYnRHSWFUZEExYkNKbmJUMmdLOFFHZjZwaHZHOEc2bDdBLTVabktiTWJwV1lSSGNmUXQxbldoRTlvVWc?oc=5
 
-## 日本株 下落 要因（1件）
+## 日本株 下落 要因（2件）
 
 - **悪材料出尽くし？利上げも気になる中で注目の｢好業績3銘柄｣ - 四季報オンライン** _(四季報オンライン)_
   https://news.google.com/rss/articles/CBMiV0FVX3lxTE9SZ1ZCeFR0dkVwUzZLbXNLay1Cb1R2bnhlUndtTFAtWjUySFdOMGN6RGdOeUQyQmk0bEprdE90Q1BfTHhjTTBIM09nQjdLanoxMVZuVVkzVQ?oc=5
+- **日経平均終値1665円安、6万円割れ 「OpenAI苦戦」で半導体売り - 日本経済新聞** _(日本経済新聞)_
+  https://news.google.com/rss/articles/CBMibEFVX3lxTFBXMGRNQ1ExSFhYenNsc2ttXzlDWFl4cTFLRk03SFVmSGl2NVNMaUZ6V0lkTGxmOHNYZ3l1QUM3REw5SnZMUnM0di1DUlVKUlRjNHdReTdWVm9HeWFRS1BPSkVlVHFrSDlhNzBlbw?oc=5
 
-## 日銀 金融政策 株式市場（3件）
+## 日銀 金融政策 株式市場（6件）
 
 - **日銀の利上げペースが株式市場に与える影響 目先は銀行株にプラス、不動産株にマイナスか 野村證券ストラテジストが解説 - 野村證券** _(野村證券)_
   https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwY0Q3T0lSemxfX1Y3MVZ6U0o5czNMVld1QW1hT2pjZ1hqYWw1M1pVRW9uN0x5dFNXRjl2SXVwcVB4bnZibGRCYkVVU0pWZ2xvRC16OGxKRHktRjdBajFZ?oc=5
@@ -98,8 +102,16 @@
   https://news.google.com/rss/articles/CBMikAFBVV95cUxPQlNfNnpsZjY3dm5wTGdKaDk2eVRrZUZTU0lGUUZzTm1qVE9xWk1HWDFtUEl6Z21uNzNLTV9iV2hzQ2xfVm41Ml9HYnctZDlCQkw1aHBWeHJYRFpGUU5kN0Z2WFh5VGZncEc5bzhTZWZadkhCaDBOTi0xU0dldXZRMUJOU2ZINENOX3E4YWxzOFM?oc=5
 - **【日銀総裁】政策判断へ思惑にじむ 市場は前のめり - 山陽新聞** _(山陽新聞)_
   https://news.google.com/rss/articles/CBMiUkFVX3lxTE94UGhBLWlkcUNieDBiNEZJZDR3dVpoU2lVS1FsaGViajlxd0VfOGFEa0d2Y1V1UzZxYXQ4V1h6Z0VNXzI1MUstamJhSEpKUWd6enc?oc=5
+- **30年ぶりの金利水準の意味（久保田博幸） - エキスパート - Yahoo!ニュース** _(Yahoo!ニュース)_
+  https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb0N0Q2RSWGZRZi1VR2VmWFI1NnMyaHd6Q0RTNEdqaHp6R3JWdTNtTVpIaWROa1dRYWp2Z1lqSVRBMkV4b3RTQUUwa2IybDZRblVxYUV0UDhmXzhmdWM3VXRibmhURmdpOUI0ZHF4czdmUHNZbllxMGNvQTRQbWpqcklSdTktU3BI?oc=5
+- **【小倉正男の経済コラム】円安が止まらない 背景に日米金利差 円売り・国債売りの一方で日本株は上昇 - https://kabu-ir.com/** _(https://kabu-ir.com/)_
+  https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZbjJSbUs4UU0xRm90QUpqZEpaRHZneURRS0NrNzFMN3ZyVXF2ODJCOWdlTjN3RTdkaXpCMm9Va3p4Y3Z5eEU4X09nMmt0N1Brc19ULQ?oc=5
+- **FX実践解説、ドル円「米雇用者数マイナスでも１６０円台維持」（2026年12月4日） - 外為どっとコム** _(外為どっとコム)_
+  https://news.google.com/rss/articles/CBMiY0FVX3lxTFBGZW93VVp0Z3I2TjlDVzN2NXBLMEtsdm5WZWpGZlNDbjlFYXQ1Z2pYNkI1ckk2aVVPMGNZcXhWdmlsYkkyYkpTbzZ3cVJZS1BjQU83SkRWY3BBdm9HTUlLdkVDUQ?oc=5
 
-## 円相場 日本株（1件）
+## 円相場 日本株（2件）
 
 - **木野内栄治が｢年末から日本株はAI相場に戻る｣と見る理由 - 四季報オンライン** _(四季報オンライン)_
   https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WNGhxQ2V2MzhrYTNxNUUyb0hVeERPOTE0cHA4NTRFQjdyZncyNmhNeXdiSXhYZXVQd0VhVlZybGxDZ1ZiempKWmZpWmFnZFhzZzVvekFxSQ?oc=5
+- **（朝）米国市場は高安まちまち　情報漏洩のリスクが意識されるもセキュリティー株は上昇し売り買い交錯する展開 - マネクリ** _(マネクリ)_
+  https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CT21JS2ZXVUVoa2NWcjQ0c0ZwdS03cFR4UDIzS3pFMWlOVXNRRXdlU2ZRd1U2YUNzM2drR0x5QUN5d0FiZkotRVJ5aXRFM2VFTVpkMdIBV0FVX3lxTFB5RzRYVXdEWnhubXVqNENiQ05VX0N3NEZob2hPQ0tuT20wcUJUa211RV9vZTI2dmNkbmY5REFSYk5ZMFkxSlJ4ZVQ0OTNZQ3pqdHFWMDlKTQ?oc=5
