@@ -13,7 +13,7 @@
 - **Fスターズ、Sansan、ソフトバンクGなど／本日の注目個別銘柄(フィスコ) - Yahoo!ファイナンス** _(Yahoo!ファイナンス)_
   https://news.google.com/rss/articles/CBMihwFBVV95cUxOUjdjYWZzRU05cUpWWEp2c1I1SnBqTXR3eldaeDhjVlNmOTlERDAyUVhLdFhUbHdsb1IyYlp0aE5XSGVqZm9QX24wbjM5cVdNQVZzcmVRRDFXN3FYblRBR3hxMjVPaWUwNkwtZmRHd091TTdyeExjbmVjd21EYXlHZjNxZGwzT2s?oc=5
 
-## 業績 上方修正（5件）
+## 業績 上方修正（8件）
 
 - **業績を上方修正 全保連、増配も - 琉球新報デジタル** _(琉球新報デジタル)_
   https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5aTFmR0FvSXRhZHI4S1F6N0tEWFRJZ2V6aUp3OExzbVhXZWJIcENZdk03QjhLUzhwM19acks0M2Etc3JpTEd3THFmb3dPWDRpQ0VFWjNWY2E4d0JNU3daM2l3?oc=5
@@ -25,6 +25,12 @@
   https://news.google.com/rss/articles/CBMiRkFVX3lxTE1rRE1mX2xxWTVGQUg0andXUXhEcm1qZXFoMk9OOU5UbU5vZTBieWdkNDhFUWNrX1dqb0dmaGtrWmdkX0EtNEE?oc=5
 - **全保連 - 日本経済新聞** _(日本経済新聞)_
   https://news.google.com/rss/articles/CBMizAFBVV95cUxQbm1jdEUtWVNYUmJCRFIzUk9yOGxGNTFvMW40YmJCNjRPSnQ3YXRNTXV5U1B2TEVFcVYtVWt2cFBYUW8xQ2IxdjdUYUQxeWNqb0JSVEM0R2lqaHphVFlrZkd3RXp3aUdMWUpHX0NpNG1aYlVPODFvaWthdGdnTEpaTElGNTllNjVya3hKQ2M5dkVseEo5MzdoMUxXQzk1cjlndnZKaE9CN0lxdnhPM09BRUEyclE5OGQ3X2V1bnI2UTdvejBuZGxWZHkwRGI?oc=5
+- **今週の【決算】見どころ 全チェック！ ＜決算特集＞ - 株探** _(株探)_
+  https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfdzJtNWVuMTNiRjFuV1hFRWZIMlBoZXFtVFltcmhuWjd1LS1DczBjbDdPMV9VR0FkRWNJRzRzVVYyaVp4ZXpJbHNWcVJ4RExaWW5YaGxoUHBkQWFTNjBwaA?oc=5
+- **NTT、2026年度の第2四半期累計決算は営業収益が過去最高を更新 通期業績予想を上方修正 - Biz/Zine** _(Biz/Zine)_
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTE9mRWt6Sk1EdXliWVJJZ3RqMUg1X0YwcFJUNF81NWtMR1FEWWFQTjNydnI1SzJsd2pVZEViWXN0SGhlN3JOZWxDbHFQY092c2hk?oc=5
+- **リブ・コンサルティング（480A）、上期売上高は前年比19.5％増・営業利益15.2％増 AI需要拡大で通期売上高予想を上方修正 - ログミーFinance** _(ログミーFinance)_
+  https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oaVBBNVN1MWlQTlpHaDNUQnNUcndnang2NndnREhiZGVtZHlkRmJ2ZEpVNEJNaExSV3RZV3JDY01VUzFyb3VfTWItMDl5WDRzUkE?oc=5
 
 ## 増配 自社株買い（4件）
 
@@ -50,7 +56,7 @@
 - **下げ波乱に逆行した医薬品株 - 早見雄二郎** _(早見雄二郎)_
   https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxNUJOMENwOW54ZktEdDlPMkZxSzNvMHM0d0RZTUd4NkNaT1FhbEZyZFFuRTJLWVo5SmJrNHkwUDNXaWRDLXRMYlk1b0ZDZlZ1?oc=5
 
-## 半導体 関連株（5件）
+## 半導体 関連株（6件）
 
 - **日経平均は反落、半導体関連株の一角に買いも利益確定売り優勢／ランチタイムコメント - 株探** _(株探)_
   https://news.google.com/rss/articles/CBMiUkFVX3lxTE83SjJaM0VxLXdyczJiQzIyLUF2cEJNb3dMdmZqUjJ4blFfZEpKQlI3Y3N5QUFpLTltZ21qYm44SnFmd1NkNHBWeFNZZEd3ekYwcFE?oc=5
@@ -62,6 +68,8 @@
   https://news.google.com/rss/articles/CBMibEFVX3lxTE5ialhVc3JnTXlxVk9CZVJTSXJtRGQ1VU1ZVDFEZ3EzbWppNjFnY1FrTWVIV0ZTblEtcnROZkxGQlM3S1BCb1UzSEV3UFFBdjZrR24wUG1leGdheDBwT2Q4YS1MLWVXU2xyNy1aYQ?oc=5
 - **【村瀬智一が斬る！深層マーケット】FOMC・米CPIを控え、AI・半導体関連の押し目を見極めへ - 株探** _(株探)_
   https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFcUtYbUhIcEttY1VuUktuMndlbzgxNVRDQmI0d1lUaFM3S25zSlNraWN4ZWpjczhYWl9TTzZET0VTNmtsZi1fa001WVFPVkRFTi1Rc1M3cWg4djY1WWkybg?oc=5
+- **来週(12/7～12/11)の日経平均株価の予想レンジは5万8000～6万3000円！ 米国のインフレ再加速に要警戒も、AI･半導体株の押し目買いの好機を見逃すな！ - ダイヤモンド・オンライン** _(ダイヤモンド・オンライン)_
+  https://news.google.com/rss/articles/CBMiU0FVX3lxTFBlUHZaYlRoamdDc2pIeVJoM2RFbXAxN09HUGY5eFRkMmg3am95YjVVMmc2Z2o2RXd0ZUVJc0lMTWdXQlNkb2N3UFFCNGhPY0NWWWVN?oc=5
 
 ## AI 関連 日本株（4件）
 
@@ -74,7 +82,7 @@
 - **前場に注目すべき3つのポイント～半導体やAI関連株の買い戻しが強まる可能性～ - 株探** _(株探)_
   https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5ZzVPNkR3dHZ3aWdJdENNRzhPSXVUUzkwbklZbldrRkIxRkhHd3kxRnhwWEVHd21BcktXdkNsalJYR1Q2QUJvYWNsMjluZlQxaHR2dE5ERlFOZFFQWkNFcw?oc=5
 
-## 業績 下方修正（5件）
+## 業績 下方修正（6件）
 
 - **自動車部品ハイレックスC､業績悪化で大幅下方修正の背景 - 四季報オンライン** _(四季報オンライン)_
   https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ES2lpdWVxVkFZUGo5YUxlQmhFWHp5Z013SXoyVzJKQzVWVV9JWHIxZ2h5dnZaSE5vUHZ1dVZYa2RxNEFwb0xUY0xlSTBUN2lCM1ZHXzh1WQ?oc=5
@@ -86,6 +94,8 @@
   https://news.google.com/rss/articles/CBMiXkFVX3lxTE4taVhCeDJGOUR1RWxTWjEtNXQ5MHV3SXlYRnlObE5BZlcxMXlkQlVXZnUycDJ1aWRWUlJxQzN3MlhpdlRRcEh5bFUwbUJndEVqRzdDR2VueFdDRTJOTnc?oc=5
 - **京王電鉄、ランサムウェア被害などで通期業績予想を下方修正 営業収益30億円・営業利益20億円減、京王プレッソインの宿泊収入に影響|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ** _(合同会社ロケットボーイズ)_
   https://news.google.com/rss/articles/CBMiogFBVV95cUxPSG84eHpCc3p3OXk0bVZHZEpUaUxVU19ackwtOTc2dlQtQzZJU0tJeV9aN2V6VklpUU55SG1OdVlkNEd3Rjk3ZG9UZXRrZjl0OVpXMFBtaEFrS25KWmVmZi04a2JZcGtOYnRHSWFUZEExYkNKbmJUMmdLOFFHZjZwaHZHOEc2bDdBLTVabktiTWJwV1lSSGNmUXQxbldoRTlvVWc?oc=5
+- **【決算速報】ＴＰＲ、今期最終を28％下方修正(株探ニュース) - Yahoo!ファイナンス** _(Yahoo!ファイナンス)_
+  https://news.google.com/rss/articles/CBMihwFBVV95cUxOY0pzdWJMOE9yWmZYcmlPVTFHNmk2ZkxraWNOa0ZtaDRmaWNpN0lXX3dDSS1aUjRSRm1FVE9QSGFYSE1MZ3lNeG1VV2VJdlZWTW5ZSTZRVFJHZGRlaWJMX1J1SzRjVVVpb0hzLW5qRElYdDNMN2ZCY0FHWHNiem9vS1VMWEdjcTQ?oc=5
 
 ## 日本株 下落 要因（2件）
 
@@ -94,7 +104,7 @@
 - **日経平均終値1665円安、6万円割れ 「OpenAI苦戦」で半導体売り - 日本経済新聞** _(日本経済新聞)_
   https://news.google.com/rss/articles/CBMibEFVX3lxTFBXMGRNQ1ExSFhYenNsc2ttXzlDWFl4cTFLRk03SFVmSGl2NVNMaUZ6V0lkTGxmOHNYZ3l1QUM3REw5SnZMUnM0di1DUlVKUlRjNHdReTdWVm9HeWFRS1BPSkVlVHFrSDlhNzBlbw?oc=5
 
-## 日銀 金融政策 株式市場（6件）
+## 日銀 金融政策 株式市場（7件）
 
 - **日銀の利上げペースが株式市場に与える影響 目先は銀行株にプラス、不動産株にマイナスか 野村證券ストラテジストが解説 - 野村證券** _(野村證券)_
   https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwY0Q3T0lSemxfX1Y3MVZ6U0o5czNMVld1QW1hT2pjZ1hqYWw1M1pVRW9uN0x5dFNXRjl2SXVwcVB4bnZibGRCYkVVU0pWZ2xvRC16OGxKRHktRjdBajFZ?oc=5
@@ -108,6 +118,8 @@
   https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZbjJSbUs4UU0xRm90QUpqZEpaRHZneURRS0NrNzFMN3ZyVXF2ODJCOWdlTjN3RTdkaXpCMm9Va3p4Y3Z5eEU4X09nMmt0N1Brc19ULQ?oc=5
 - **FX実践解説、ドル円「米雇用者数マイナスでも１６０円台維持」（2026年12月4日） - 外為どっとコム** _(外為どっとコム)_
   https://news.google.com/rss/articles/CBMiY0FVX3lxTFBGZW93VVp0Z3I2TjlDVzN2NXBLMEtsdm5WZWpGZlNDbjlFYXQ1Z2pYNkI1ckk2aVVPMGNZcXhWdmlsYkkyYkpTbzZ3cVJZS1BjQU83SkRWY3BBdm9HTUlLdkVDUQ?oc=5
+- **ドル円見通し｜米雇用6,000人減でも160円台 円安の流れは変わる？ AI株急落、FOMCの焦点【相場の現在地】2026/12/5 - 外為どっとコム** _(外為どっとコム)_
+  https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ic3ROVUNBalVacUR5ZU81S1IwTng3dng2azJOUFZnZzJTdFdkaDBvMGdpTHdWRkdwV0dTbG4wLWlwQWdPVm5zanR5YmFmN3B4eGhzR0YtZWFVMWd2ejVjencxSQ?oc=5
 
 ## 円相場 日本株（2件）
 
