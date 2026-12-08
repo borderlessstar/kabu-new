@@ -1,105 +1,122 @@
-# 📈 今朝の株ニュース（2026-12-07）
+# 📈 今朝の株ニュース（2026-12-08）
 
 > ⚠️ これは情報整理であり投資助言ではありません。最終判断はご自身で。
 
-## 日本株 注目 銘柄（5件）
+## 日本株 注目 銘柄（4件）
 
-- **【日本株12月相場の注意点と注目銘柄】AI半導体銘柄に底打ち感が出ても個人の損切りラッシュが株価の重荷に!?「“節税売り”に無縁、かつ出遅れている株」の条件とは | 先読み！企業業績 株式相場の歩き方 - ダイヤモンド・オンライン** _(ダイヤモンド・オンライン)_
-  https://news.google.com/rss/articles/CBMiTEFVX3lxTE5qTmhsVWtiZlhFQ25VWjAzcmIweW5zd1BrVUFhdXoxUkpEczF4YWlTSTBlWU9OdFpadk83OXFPbFdhNFBWbEU4VDgyYmc?oc=5
-- **年末年始に注目！？ 人気YouTuberぽんちよさんが選ぶNISAで買いたい日米の注目銘柄10選 - SBI証券** _(SBI証券)_
-  https://news.google.com/rss/articles/CBMi5AJBVV95cUxPNVlhMHJXeEtidXBwekJ6N2VfTkprOVM4eEw5dGRZVXpWcVJzTlhvOG5yWnJvNzdDVTdnWFYtSDlwX3puaWpkSFV4dklqUGpfaDVBbXNxRzh6Z1h4cmNLQVNEdVFVb0JaSmh3ZDFoQ0lKSHBKd2E4a1lxRzRDRjRlMjJSVFBkS0djRnpVS0J6d0tJaHZSejJWVmlMMHhQREZWWmROTGFFalgxVlNrNzh3ZWhIYzZfVWZnRWZiY1hCbVp3Y2VoNEkyNDFaZlBoeE5CWWQxVEQ5d0hTNlhBR2RGenpxeGkzT191VTJHemJ5X0doVmctOVhMODVnUFJRRnB1cTkySGladGdUQXZfT1dFZkQ0eU0tWkt2bkxBQ2FLLTIybjZEbS0taUdzZW1tc0I4WjNMQlpCNXFLalZfMDBqZnI1MmpqY0dpSTcwT25sdkJSemV3WDFtYy1icHFfZF9GRk95Rg?oc=5
-- **本日注目の【自社株買い】銘柄 (4日大引け後 発表分)(株探ニュース) - Yahoo!ファイナンス** _(Yahoo!ファイナンス)_
-  https://news.google.com/rss/articles/CBMihwFBVV95cUxQdmprWGtLR1h4RnladmdmSVgzRnFybVZTLVlET2MyZ1kzN3BOWXYyZ0ZaSElxWFIxZzNVOHBiN19QeFlIcGtoanUyeVB1eHpfMllWY3BaYlZjenpzdnBhVzhFNGZOUTV6U3hOc3ROR05IODRqb2lZTkVMU09rNnR6Y0FOYm1sTDQ?oc=5
-- **【12月の注目株主優待】配当利回り6%超の銘柄も！ベテラン優待投資家3名の厳選9銘柄 - トウシル** _(トウシル)_
-  https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ORW5PTkRobmtIbVV5VEJyMGlqS3kxWDh5eEJGejlMYXAyMWZWZ1VyUXZfQ0hzb194amFrV2k0RGtXenNkWjVOY0Etajg4ODB3WkFYdmE5YUl6Zw?oc=5
-- **明日注目すべき【好決算】銘柄 カナモト、日本ハウス、トミタ電機 (4日引け後 発表分) - 株探** _(株探)_
-  https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iUl9MU1Nxb244a2U0RFlhMmZPenlNby16bDBVcHBhNDlUaFRKZmlWbDQxcEhkQ3JubzJBM1JFMnVoWlhNMFljdko2LXFVU0RpNnRic090WVJVRGpVMU5mSg?oc=5
+- **日本株、節税のための損出し要検討、塩漬け銘柄を減らす（窪田真之） - トウシル** _(トウシル)_
+  https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZZHVGNV9qaFlOQ2FiMm9yemVqUkJhaEQtTFJGM1poZy1BSnh5ZUFNUnIyNmJvTV9wb1BibkRfbFIyNm8wYklTSHhpWTFPem8ta2Z6dy1QLVNLdw?oc=5
+- **テクニカルで選ぶ注目銘柄：ＪＴ＝２５日線突破しミニＧＣ形成寸前(ウエルスアドバイザー) - Yahoo!ファイナンス** _(Yahoo!ファイナンス)_
+  https://news.google.com/rss/articles/CBMihwFBVV95cUxNZnZDdlNTbURka0FaaXl5RDlwZmtPWFE2dVB5a1BBOTM4aXdLYVpXYS00bENScElwSjRsZTlvZ0tZeE8yMmF1Mkl2U0ExdzN2aF8xYkFxVWpLUTRLN2dxZTFQUEQtVjRRSmhZS3BKUEsyOGRCX29sVU5ZQVpBZVQ0UjFwckpXM28?oc=5
+- **［動画］【日本株】節税のための損出し、塩漬け銘柄を減らす - トウシル** _(トウシル)_
+  https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IZHJ3TW5wYlkxdmVXdTBGclg5d2tRbGZHUWN5WXN6d01fTy0yZ3pnUXhOOWFUTTBWYzBfSW0tLU8zQk5KUDl0U0dVazMzSzlRd2JnTTVReTdGUQ?oc=5
+- **本日注目の【自社株買い】銘柄 (7日大引け後 発表分)(株探ニュース) - Yahoo!ファイナンス** _(Yahoo!ファイナンス)_
+  https://news.google.com/rss/articles/CBMihwFBVV95cUxOamJLcmZTM2xMLWptNFc1aHBFQTVZTjdZTjJmbmI3SFVRTnI2a1cyVVVVLVQxRDk5aWJuZ1QzS0dPOHBOVkJjak53OFF3SGJGNHRLaDRyamRFcUNZNDQwYUhoT0lHV1BzWmc0UVAtc2ZJbjRpbm93VzRtNzZnbnF1T05ZY2l4VEk?oc=5
 
-## 業績 上方修正（3件）
+## 業績 上方修正（4件）
 
-- **上方修正“先回り”、27年3月期【業績上振れ】候補〔第1弾〕 38社選出 ＜成長株特集＞ - 株探** _(株探)_
-  https://news.google.com/rss/articles/CBMiYEFVX3lxTE41alVjMkEyVXNHNnhyNEhqSmxvT1A2N1J2TDVQN1IyWHBxYnl2cUJoYWViU0hJWDVMREY0ZUh5dnlnQUViSHQ1aVBBd1pRR0RfVEVaMV85Rk80U3JEQXFiNw?oc=5
-- **◎〔決算〕中部空港、今期業績予想を上方修正 - 時事通信ニュース** _(時事通信ニュース)_
-  https://news.google.com/rss/articles/CBMiXkFVX3lxTE14WUVBUHJ5NTFjc3pZNkJYS2VkdWk3TVZaTzN2R2VEX3Z5d1NHLWtFOU1UVlNGcFNLUjFDZDNkdUJkZHg5cndrM1NYcXlzcHN6OWt3VmVtaUdxRUxiRnc?oc=5
-- **業績予想の上方修正により、ネットアップ（NTAP）への投資判断が変わる可能性も - Simply Wall St** _(Simply Wall St)_
-  https://news.google.com/rss/articles/CBMijAFBVV95cUxONG8wWlNjcG4yLVFhdlE3a2sxelE0TE1LTmJ4dzhpbVYtM3RRbGcwWm9hR0hLS0pQR1piLUxWaXRzUk4yd0xZb1NsWnF6ZGJMa0w2SC1KRWVkNEkzQlJXTnZNWldfV29jNmR5dks2TTVFazRxbkhuNnJRSm1BN2ZLNDlsVEFWOUg5SzBGYdIBjAFBVV95cUxONG8wWlNjcG4yLVFhdlE3a2sxelE0TE1LTmJ4dzhpbVYtM3RRbGcwWm9hR0hLS0pQR1piLUxWaXRzUk4yd0xZb1NsWnF6ZGJMa0w2SC1KRWVkNEkzQlJXTnZNWldfV29jNmR5dks2TTVFazRxbkhuNnJRSm1BN2ZLNDlsVEFWOUg5SzBGYQ?oc=5
+- **データアプリ、今期最終を2.2倍上方修正 - 株探** _(株探)_
+  https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTTnh1YVdGRHNQWHVhQzZxelVQUkF0dmZRNXE2eHUtTHNFcktCZmx5akhYVFd1c3hlOTBpcndESERFNkY3M3lUN0hHcWlZVm1WSGc?oc=5
+- **決算:PAコンサル、子会社売却で純利益84億円に上方修正 増配も実施 - 日本経済新聞** _(日本経済新聞)_
+  https://news.google.com/rss/articles/CBMibEFVX3lxTE1pek9DV01XYjFzX2VibFlOVjQ5QXBoanh0ejFBSEFEamNKNXdTWG1GMXpFbDlzbHg2XzZ1U3RETFowaWxOR3JEb1BxTGc0cEFFaVd2X3lFenFYMkFPLThSYm9FNWI4b0hYeFBQQg?oc=5
+- **AI・半導体に変調？金利上昇で序列大激変！ 半期決算「勝ち組＆負け組」【2026秋】 - ダイヤモンド・オンライン** _(ダイヤモンド・オンライン)_
+  https://news.google.com/rss/articles/CBMiV0FVX3lxTE1nc2RqUjRXUW1tc296dmFoT1dtMUMyWVlxQnlScXlnOXlJTlMtWE5FTEFfcWt6VHVPcmxWbUFRTldNTGtiNFNGdGhMT0NILXloSV95eTZtdw?oc=5
+- **【決算速報】データアプリ、今期最終を2.2倍上方修正(株探ニュース) - Yahoo!ファイナンス** _(Yahoo!ファイナンス)_
+  https://news.google.com/rss/articles/CBMihwFBVV95cUxOd2FwQVVWRWgtQjFKRDI4dHhrLWxBRG5aYmx2bGc4c2Z0T0tRTHJFQVlycjNBQUtXNFFScy0xZjRNdVNlVDZDLUo3M2VoVC1LQndySWcwV1dOdkZjblNiUnZobkFMdWpkMHN2WU10bUQ5dWJVYUxTQVp6Wl9SY045QWotSmhuLTQ?oc=5
 
-## 増配 自社株買い（4件）
+## 増配 自社株買い（3件）
 
-- **キオクシアが自社株買い枠2.2兆円―アドバンテストと配当・株主還元を比較 - Infoseek** _(Infoseek)_
-  https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTN2oyZnlGRG8wTTFHRVpJZ1g3THJLTVZEWFo1dVd4RTM0RjBwUnRVeURKU3dhNDBSQXJmRmstUE9sZXg0bjlOUEhKMUpKYWpUUmNkbmJRcDF6NTQ4U0Y0c3F0Y1_SAWRBVV95cUxQUzdqMmZ5RkRvME0xR0VaSWdYN0xyS01WRFhaNXVXeEUzNEYwcFJ0VXlESlN3YTQwUkFyZkZrLVBPbGV4NG45TlBISjFKSmFqVFJjZG5iUXAxejU0OFNGNHNxdGNf?oc=5
-- **配当増額は、マスターカード（MA）の投資家にとって何らかの対応を必要とするのか？ - Simply Wall St** _(Simply Wall St)_
-  https://news.google.com/rss/articles/CBMinwFBVV95cUxPTUhIM1hIcHVaUGhaTXJZaXdtRVJ1eXF1akVfQldkV3RVMW13ZHJ0cHRSTmZLUWpFeWxqZDdWVHZtMGtGeTNFeHhzSnBHdlB2V3BMc3BEeTU5c3NIcUVpX0F3cFM3MUNaRDd0MWNhWlplR1FsNGNsYWtYbTFsckVKYmRIc3BwNVgxQ0JsTTBwX2VycHRWVWowOWxTZHl6WWPSAaQBQVVfeXFMT3RLNnlERFhMTmtLMndJMDFSN2JoTEI4RlhuU0hCUFRjOUZ5SkNVUDFpVXFlUUtibVV5bzVWQ0liT3FLZ1dncm0tMFFDb0hWRDVSdE9aUXpjMERWZkdlMXQ2R3RaNTR4NEN2R0JhOEk5cVZYaXNleEZiQlN6RFJjWFYxdVpURFlUV2d3WWw3clBlemlaRWlYWFQwWjBmM2Uwd0lHV18?oc=5
-- **日本郵政が上場以来初の通常配当増額　ゆうちょ・かんぽと配当利回り比較 - Infoseek** _(Infoseek)_
-  https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQalhHZ1E2N3ZBWmNDdFFSNEp6MlNGT1lsTkJhZ0hyN09WV0dNQlFOSXVRNFBXOWVKeWlzTWJ2MVNSSDBPNmgtRkc4MUFJbWI0VzBtcEljSGZucXNyV0VB0gFkQVVfeXFMTUdISnpjWUsyQkNYclBPcGdCSUNyMEtFWldaV0FJMS1RTUl3LWk5T0xNY0R4TUpaZXp0VjM4ZTVJOG9meVJZOFZFRWI0TlhZeE5QaXhmVmJ1VFV6VmZyQ2xNUzJzSw?oc=5
-- **[Overturning Market Common Sense] The Latest S&P 500 Earnings Data Reveals 6 Surprising Truths Investors Should Know｜決算ちゃん - note** _(note)_
-  https://news.google.com/rss/articles/CBMiZEFVX3lxTE01YlVjUHJEcHNmSTRYTGVjTTNobGtWcVVlaVpLSmhMM0FHQkxVencxY0ZBdDA2ckFvNHpQUS1aNFBKNmx2TTJobjZmT2xwbXV3eUxJV2ZjMVlTUUNpaEwzM1NyOWU?oc=5
+- **イーライリリーが最大300億ドル自社株買い、マンジャロやゼップバウンド好調－増配も - Bloomberg.com** _(Bloomberg.com)_
+  https://news.google.com/rss/articles/CBMid0FVX3lxTFBvQ3pyOWhvTGRydFp5ODh5Wmc1QVZ5b2prNFViY016VlMySmNqMDFOT3BUNXRUNUNEaGtwVlB6LTFtcndNT09reVdFVVpnS0stLW9lVVNQaDhtdjg4amlJSmo4OVBWdWQzcm91dzV4ZnZkRk5zS0NZ?oc=5
+- **イーライリリー、３００億ドルの自社株買いを承認 四半期配当も１５％増配＝米国株個別 - 株探** _(株探)_
+  https://news.google.com/rss/articles/CBMiUkFVX3lxTE8wMjhTZ0RzN0FnLVB1QkhkU01hR3Z3dXhTVjVTcnExc09haEw3WnNYenlQVnFKcVFqalJXWjVZb2M3V2dmR0R1aTdvMzlacnhRcGc?oc=5
+- **キオクシアが巨額の自社株買い、カナモトは中計前倒し達成・増配/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」12月7日号（ダイヤモンド・ザイ） - Yahoo!ニュース** _(Yahoo!ニュース)_
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE5tMUwxUmc0SEVfYXN4RWpiUHJhVEU3X0R0dklQM3VKUE1tekRXbXFGd0ZHNUl5SjZyUEpZZVRoM0lzMFU3Q1RQRXNjbXpoSE9JV29jMEd2ZlROdFlJOGR0eUtYV1p5SkNoelFMS3oxb24zemtjSVY1Y0RkdXgwYjQ?oc=5
 
-## 新高値 銘柄（4件）
+## 新高値 銘柄（6件）
 
-- **マーケットカレンダー - 日本経済新聞** _(日本経済新聞)_
-  https://news.google.com/rss/articles/CBMikgFBVV95cUxNM2RBakVHTXlCX001c1VTRkRMSDJVaF90eS1kWmV4NENjT0NuaGZoWU8zX0gxTzZtakJhTTQxb0wzUzhCRGhmU1ZkajZCbUlNdUVlWktucUtHb01LWHVpN2Yxc1g3VWk1N0N3N0Z5NjUzZ1lpNW5RTDVxS1pZcWVtM1hqS0ZEM0FzRDBVWlpialhSZw?oc=5
-- **12月の信用「高値期日到来」銘柄（3）(株探ニュース) - Yahoo!ファイナンス** _(Yahoo!ファイナンス)_
-  https://news.google.com/rss/articles/CBMihwFBVV95cUxNZjVSRHpNb2pYOGlHdXlPU0d0MFhsdzZmMEE5WXhhVl96Q0c4akFkZklSaFVOSWVDMmlIeGozVXFacjhoNVVzYXVsSENRVDNGQXpWczk5cUtoWHVUcVFtUld3OU02QmRKZjdrZGUtTklXTFpSSDZVN1V4UlVFT2JfR2ZsWVNEeVE?oc=5
-- **AIの「父」と呼ばれるクロード社の株価は、歴史的な転換点を迎えようとしている。 - Vietnam.vn** _(Vietnam.vn)_
-  https://news.google.com/rss/articles/CBMigwFBVV95cUxNN3EzUUFhUlZJb0R2UW4wM3lVeXhxR3JneDhTb2VFRHlGRHpNeThKMGFkaF9xNnV1Z0ctMnM2NEo2SUhjQTZfVy1wM2hsbm5NS0p4b0EwbS1mR0ZXczNDMUVLVEVObmtHMnZCQ2w0S2dhazhadDUzSkpXdGlnaGZQTGxrRQ?oc=5
-- **今週の【話題株ダイジェスト】 ユビＡＩ、児玉化、Ｈｍｃｏｍｍ (11月30日～12月4日)(株探ニュース) - Yahoo!ファイナンス** _(Yahoo!ファイナンス)_
-  https://news.google.com/rss/articles/CBMihwFBVV95cUxQcnBhdV9iVldfbG9iNTRLSUZQXzQzRlRsajB5bEVtaEdvWHlwWksteVFTNzcwNm5iZ3BuYXRzV25BX3ZodldWZ2JqWnVYQm9xUEY4VlFrSUgwQ3hZVC1RVEJYMGtoSDJoNUFPaHFXSmhMb3Y2MUV4Z2RIalJnS1VDa3JqQTZBS1E?oc=5
+- **日本ハウスHDが4月以来の新高値､27年4月期予想は据え置き - 四季報オンライン** _(四季報オンライン)_
+  https://news.google.com/rss/articles/CBMiV0FVX3lxTFBka01uSlp5LU02NkFmZUx5bWxSa0pzNHFCdk5nQ1VadVI1YTlwVXd6c1huQlYyWGpNNndydkJzNUs4TW9ZNnY1YkY0OEVhdXZYMy1vajExNA?oc=5
+- **ETF売買動向＝7日前引け、野村ＳＰ配貴、ＧＸリー日株が新高値 - 株探** _(株探)_
+  https://news.google.com/rss/articles/CBMiYkFVX3lxTE83VHl3LWNoaVhXa1hySDFFbFIzMWU5M0JWSEQtYjR5STNUbmtLN3VmdEFZYlE1NHU5UlVSSzc4dmlaNk1MMGpldkdlTzFULW44Z2lZQjQtb0hEOWpPcWdOM0hB?oc=5
+- **日本マクドナルドHD株が一進一退 11月既存店7.8%増収でも高値警戒 - 日本経済新聞** _(日本経済新聞)_
+  https://news.google.com/rss/articles/CBMibEFVX3lxTE1xMjBvQ1pnT19CSmxiT0pfWWRCVkJ3VzkxQVhQZDFJVWpjR2J6U2N6X2ppOE5SeG9MVEtsaWJyLW9xMERua25xZmwwNGFNOWJCZmc0dE15S3ctbk5ISWFnTnRWcWdSYXZzR0RTbw?oc=5
+- **建設技術研究所が大幅反落､145万株の株式売り出しへ - 四季報オンライン** _(四季報オンライン)_
+  https://news.google.com/rss/articles/CBMiV0FVX3lxTE13NE83N1dWTW1qMFFfZnFoUEpPUURkLW4zOXFGSWNTWEZ1eldDZzZzcVRGWktKUnp6eXdDT2VUZUx5dVZlRDJMN0N1d2YwMHk0ZUJ3UEhHZw?oc=5
+- **ETF売買動向＝7日大引け、全銘柄の合計売買代金2498億円 - 株探** _(株探)_
+  https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsMXRPSkdCSHl6VFBaOGhXeFlOeUhidUF1YjRxZmozWlJvdGlsck9aYjktd2hXZWRpUmpQRnRrVVpaMlNETHpVdGx1WkNDbFMxMXc?oc=5
+- **カナモトが新高値、連続増益・増配予想と中計上方修正を好感(ウエルスアドバイザー) - Yahoo!ファイナンス** _(Yahoo!ファイナンス)_
+  https://news.google.com/rss/articles/CBMihwFBVV95cUxNQ25uWmx0eUxoSDk1VkxtWkN3M0ZpV2JuUThNRjJIV2dNTnJxM3c2c1NUekVvVzhoZEZwQ1Z2a09DUmpPSmJUNDZMUV8xS21nRFBEQV9QT2c2bldNX1VZcmtpRjZ2TE5XQ3NvU0c1X203MktSTzZ0bFlWRm45NkkzbkhjRGpkSjg?oc=5
 
-## 半導体 関連株（3件）
+## 半導体 関連株（4件）
 
-- **日経平均、27年末に7万3000円 利上げ加速で銀行株に注目 - 日本経済新聞** _(日本経済新聞)_
-  https://news.google.com/rss/articles/CBMifkFVX3lxTE84LXBLTmxmWDRoalBFbnF2RnFaVWFjck5BZUJMSGhrLWxhVVhNX0lQZjk3ZmExYkJHY2JQTnQtQ1RQRmFwNms5X2hmZVFMSE9HSXhjUV9ZV3I4X1ZubWgtblczajJpZXRmNGhoSzAzZzN1dHBudXpEZmc5YXh2UQ?oc=5
-- **東証大幅安、最高値から１万円安 ＡＩ、半導体関連株に売り膨らむ - 山陽新聞** _(山陽新聞)_
-  https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxMnVxbkhfQmhzZ0hIY2ZlVU5qMDNhLVcybHB4aWhHSGlHUWZxa3lQUVNobk5MNkpJdklZLW54Unc3bmFSdUMyTFJ5eGV3ZWpkWkx1VGpwdExob1k?oc=5
-- **株価も配当も“両取り”できる…12月権利確定の「連続増配・半導体株3銘柄」の実名 - 現代ビジネス** _(現代ビジネス)_
-  https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFRVRFWncyQkFJTm9GMGIwRXZGbjRXeVcyY3hZSTFwTVJId3NtVE9OM0RHbzVTUTh3dVJFMlNGcWNkRms0cmlZS1F6UVczd2s?oc=5
+- **東京株式市場・前引け＝日経平均は続落、半導体関連株が下げ主導 一巡後は下げ渋り - Reuters** _(Reuters)_
+  https://news.google.com/rss/articles/CBMihgFBVV95cUxOQmFkMXdtbTNNbjZ6aWNua0hBbmxnTzR3WVBQMXVrdXZJM3VUMk1iQXpMUUJMUGpNRnpIc0JlRmFVLVpwX25FT2JKZjhCTE9GT3JOenU3WXFZS1lwTXNEZC1HT1Njb0IyMVVjOWhnNC1HWDVVbmVfVzI2Rjg0MEF4QWF6OS1mdw?oc=5
+- **８日の株式相場見通し＝続落、ＡＩ・半導体関連株の下値模索が続く展開に - 株探** _(株探)_
+  https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KRWFNUzEza0JYeGdGTWlNUk5nLTdJRzF1N1pUN2RWNlM1ZW5xVXVqN1c0WTY0bHM1N2xzanVLQWpzUk10bGN3eGVsekZqb1lKR3Q3UDR3R3ZSbk8xT3dqZA?oc=5
+- **NYダウ、3日続落し340ドル安 AI・半導体関連株に売り - 日本経済新聞** _(日本経済新聞)_
+  https://news.google.com/rss/articles/CBMibEFVX3lxTE5RUlBSeXNNU2FadzB1S0JUQ0RTVUQwUjcxZzlENk43VF9hakpPSndmX0dwM0I4LUU3WmN0QWEzVnJVb2xxazNHLWVnVkxLbnlrSFpCREhZZUNpd2p4em5Ib0hZbFhXdkRYT2UtTA?oc=5
+- **午前の日経平均は続落、半導体関連株が下げ主導 一巡後は下げ渋り - ニューズウィーク日本版** _(ニューズウィーク日本版)_
+  https://news.google.com/rss/articles/CBMiWkFVX3lxTE56TXhYaUFOWkhkNTlkSGIxanpfOXJyd2ZqR1k1UXlQUXNUSXJVNV9qSUJibDdFcUFvd3lBdUtVTUVpR2tBOEw1MHdVejFVUFNwTnhLMlF1R0p5Zw?oc=5
 
-## AI 関連 日本株（3件）
+## AI 関連 日本株（4件）
 
-- **「日本株強気」国内勢鮮明で海外と温度差、AI警戒根強く－市場調査 - Bloomberg** _(Bloomberg)_
-  https://news.google.com/rss/articles/CBMid0FVX3lxTFBGUVJUQUowaE0yOFVZRmxSNDBHTVZJYUpTRDlTYk04dm1EOUpseS13NHhHTjJPTThnSXZaNVl4UWRpN0JLUm5pWDRrUW0xWml6TlFYWHV0eU9YS1FsRnNWYXJ2VmRYTnRJUkpiZ1hfTVpRdXBPY1Q4?oc=5
-- **半導体・AI株は「無名の成長株」を探さなくていい……エヌビディアやASMLに学ぶ「本当に強い企業」の見抜き方 - Yahoo!ニュース** _(Yahoo!ニュース)_
-  https://news.google.com/rss/articles/CBMif0FVX3lxTE9yZm9ZczB0Y2xINGc0N0FVMFpPdU5YV2sxamxDMG5UdkdobktVZUVvODNYLVFvUi14UzJ4Q2lLcWFoOE84djdUanB6YjZVc0RoYWxKY2d3R0VQRm9weVgxbUdraTJJS3dJX1VUajRWVzhPV2xiSDZIUGNQUm9nODA?oc=5
-- **売上2倍なのに株価は最高値から4割急落？ NVIDIAの激動の1年を日本のビジネスパーソン向けにわかりやすく解説：さっつーのビジネス解説｜【第二ブログ】経営者が読むNVIDIAのフィジカルAI / ADAS業界日報 by 今泉大輔 - note** _(note)_
-  https://news.google.com/rss/articles/CBMiXkFVX3lxTE1pZEhEd1pQeHFMcHM3eHdqeEFvVG93d1ZpbDRUQm1VckpGRWdtY005LXQ5ZExqdWN0eGo0SERvYkV3MElXcGtrdWN3WVQta2NZNmRzWWhZVlFDU1FqYWc?oc=5
+- **AI関連株の底堅さを見極めつつ、ソフトウエアやゲーム関連株にシフトも／オープニングコメント - 株探** _(株探)_
+  https://news.google.com/rss/articles/CBMiYEFVX3lxTE13dVNYSTZxM0dJRURmZVMwa0hsZy1fWkNYc2NlZVdpWG1GWlM1RFdoOXhsSzlpNjU5UFVQMHV3OHdDOVNsT3psb1puQ1VsdjNUc2dMUVBLd0xlQm9sLWs4eg?oc=5
+- **【日本市況】株続落、エヌビディア懸念根強くAI関連売り－金利は低下 - Bloomberg.com** _(Bloomberg.com)_
+  https://news.google.com/rss/articles/CBMid0FVX3lxTFBaNy1VeG54MUluSlB0dUFEeDNyc3hPd0pNa1B3bHNzYnU0QVJmSDhQclN0c1JUdWQ4YW1lTXFIR0xLSGZDNDVfbDBzMXZvRHFpWHBjalZHTHUxVHA1TkNEQW9RemZTa1JhdUN6NERKUzN0cG91Y0VR?oc=5
+- **AI株は調整局面へ。今週の日本市場は「非AIセクター」への資金シフトに注目 - トウシル** _(トウシル)_
+  https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VWnU5ZFpkVDNPclo1NmpWVEFXM3FCQzNyaDZCSThrWi00SE5tcW85dTFaMkg4MThGRTg3SVFlV042QnpLYmI0UXVzNjlVYjlWRTJ3bzZJbXVSZw?oc=5
+- **日経平均は３日続落スタート、ＡＩ関連軟調＝８日寄り付き(ウエルスアドバイザー) - Yahoo!ファイナンス** _(Yahoo!ファイナンス)_
+  https://news.google.com/rss/articles/CBMihwFBVV95cUxQZl9ia0pJVjN0UWppZEY4ZTBRcDhQbGg2NG1qT0RnRlFDdXR3SWJ3U3hYb29jTHMwUkhaNGN3WHJrSmE2Q2w5b3A4R1NFVDdTN1FCTkd5RG1kQmZwUWF3UzUwNmlXVGQ2T0IxN0JLX0JvZHB4VHo2YUJoWEpGdkw1VThpZjVxcW8?oc=5
 
-## 業績 下方修正（5件）
+## 業績 下方修正（4件）
 
-- **ブリッジインターナショナル（7039）、通期予想を下方修正、営業体制を再構築 新規M＆AのAI企業「EraX」は順調な発進 - ログミーFinance** _(ログミーFinance)_
-  https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tQTV0czktMkZWTGhMNTNHOExaVW5yLWxDRU5TTUI5MkY0S3g1SkppWmVhUkxHMS1TSUlUc2JPQld2UEhEWm56MFN4VUNrQVJwY2c?oc=5
-- **トレンドマイクロの株価はなぜ揺れたのか？売上10%増でも23%減益予想、次の決算で見るべき点（LIMO） - Yahoo!ニュース** _(Yahoo!ニュース)_
-  https://news.google.com/rss/articles/CBMif0FVX3lxTE1YdHFDX2hMNUZrdWhNOTdfRGE1V3JxNlZkSUhjWThuc3Z0YkZLZUNOeUNMYkl1ZTJ1bDRFTkN4VW1NQWM4SExZc2pVOXlGTmlqMzVaNzZTQjVoMHpHblJDYzc2STJXa3dWYWNTcW9TRDgzcWcxYlNoVHpoTHVrekU?oc=5
-- **AI相場は終わったのか､2000年IT相場と酷似する危険な兆候 - 四季報オンライン** _(四季報オンライン)_
-  https://news.google.com/rss/articles/CBMiV0FVX3lxTE1UNHlnLTlKVHd6ZnQ3N1NqMUJkTDNWcGRGN3FoUnNsY2JaWlhyNGcxT2J3cmpkZ2pTbjFjWmRNQVV6TTBOVmxCUEJkS2taSE0xeV9SRlJYTQ?oc=5
-- **業績見通しの上方修正を受けて、ガーミン（GRMN）の強気論が変化する可能性がある理由を解説 - Simply Wall St** _(Simply Wall St)_
-  https://news.google.com/rss/articles/CBMilgFBVV95cUxOVndBSVRzQXhjZnNwUlI2cF9XUWVLZFZmNF9CR0Zjd1pZMHRuaHhaUkVrQ0lJOVBTdTkxOWVkU2h6WlM4SlUxQ1U4eXZSRmZHZGM4cVZqNkhUMGs1QTRSUmJnNE9lM05WNldCMkVkYUZxYmd5a0Vld0lyM3EzeHJRWkRMaFliV2VUWDR4R2lROFNfVzRmN1HSAZsBQVVfeXFMT0pyRHFtR1lRLUduLXFjcC1JaG0tNnVWU0pKNWZyZFVJOU12ZmJteTBMNWJwUnBnN21KX2UyZ2VFRDl3eElKeHB3a2VIX1UwQ0QtaUVTQkVKNjRGMmNCV2lQZGRoTGozcXdZaUN6cVYtQjRMTmhkb0RYX2ZuMFUyaVB0QUliX3lhU05PZ1NjSVBCajZTNWh0amRSRW8?oc=5
-- **Campbell’s Is Up 24% From Its October Low, but Its CEO Warned of Pressure on Margins “Particularly in the First Half” - TIKR.com** _(TIKR.com)_
-  https://news.google.com/rss/articles/CBMi2AFBVV95cUxNOFRWVUp2aWRrdXp0RmJFRnh3VXBQQmpEM3I1dW9qUzlyNjBBWUJsaFZOMjMtNW42Zm5TNzRDUk41enFDTEpuOG1lMkFxZ1hhRmcyNEFZX1hIQkhIZmdFWllGLXBDM01nQVYwZU9maWN1dE1oQlNneWZPRmdDd3FuTlMwUy1EWDNvUlREQ1ZDMTZEeHFvdkpjeDZmX1cwLVNOc0J4ZHNrVVQzRXg4VmRLTGRiMjQ2RHVtWWRXN2ZrUWdHa2R1SnI3MjlwdFB6VHZjUUZMUEdqQVU?oc=5
+- **ＰＡコンサル、今期経常を4％下方修正、配当は13円増額 - 株探** _(株探)_
+  https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZMFRURmZETWowdWNmVGRpeHdTTzRyZDltM2M5XzN1M29haE5sR0o4WGQxSFV1R1pZSUtfT0dGN2FhRl9hNGNiRlltTk4zUl9FQUE?oc=5
+- **京王電鉄---続伸、業績下方修正も自社株買い発表などを評価 - TradingView** _(TradingView)_
+  https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XaHltTFExZEZGeWZLeGdwVnNvcG5SQk9TX2tfS2llMDZyR1Y1cDdoSzRsX0szeFV4UVpWeklSdXluM1RfaTR1SGtOcG1TQjlISWxmZl81RWVGOWdKSVlzZWt3Vy0?oc=5
+- **YEデジタルがストップ安気配､27年2月期業績予想を下方修正 - 四季報オンライン** _(四季報オンライン)_
+  https://news.google.com/rss/articles/CBMiV0FVX3lxTE9uZVl5M3ZlUThMQmh1ZVhSM01BSEpqaXdLMDZ3T0s4QktOUzdsaU1wMVZTa1JFOVJkTGI1eDBCcTBDcjZGNWNrdnR1Z0FkNVJILVJDLVg0VQ?oc=5
+- **【決算速報】クロップス、今期経常を0.1％下方修正(株探ニュース) - Yahoo!ファイナンス** _(Yahoo!ファイナンス)_
+  https://news.google.com/rss/articles/CBMihwFBVV95cUxPendndFZvQ0VjMjlTVy1mS1o3X0tXY2dGcmh0NTNib19JZ2QtWTlSRS1jR2dGX05yM2diYlBab25aNlZ6cEJuMXdETktHRWxBcHphU0ZQYTBzQ1J0RFZ0Q2E1U1UxN2xiVlhxMVZCbGNzbmVnMThTNXNobXh0WHFxZ3dVNy1Sem8?oc=5
 
-## 日本株 下落 要因（1件）
+## 減配 無配（1件）
 
-- **年末年始の国内旅行 6年ぶり減 物価高が背景か 費用は増加 最新の経済ニュース【随時更新】 - ABEMA** _(ABEMA)_
-  https://news.google.com/rss/articles/CBMitAFBVV95cUxPR291R0VOQUtsQ0lNTHhyc203QTFDSkdBY2Y5enR5bjYtS2JJc3BzUkktTVVUYkNZRVJLVk1tTEQxTzVhU0JIZVp6STVZSFZlTEtOSUd1dmxTbkpOdzZlWC11Vm42ejdvLUl0Wjl0cTM0Q0ZlQUpCZkN2VGFZeDByNTZhN2F1NEZSaUpUTzJhUUxHLWJCS1hyd18yUnhFdHEtTjk0ckx1S3Q5X1Y2VXRTdlFGdmc?oc=5
+- **超大型高配当株10銘柄に集中投資！ 新ファンド「ニチハイ10」はどんな商品？ 魅力と注意点を解説！ - ｄメニューニュース** _(ｄメニューニュース)_
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE1PMkRxempWRmFtRURINld5ckp0X3JrQmdiOFRtTEsydHNtOXdGT05Vc3pMNHpEc1JySktFSmlRYXAyRXlya2JRTVhMMVBfbVFobzcyTWhoVmRpd0R5cUFfbWYyUW1oOEFaMkRMWk1XaC03MkVNSUJtLVBSUzg0cW_SAX9BVV95cUxNTzJEcXpqVkZhbUVESDZXeXJKdF9ya0JnYjhUbUxLMnRzbTl3Rk9OVXN6TDR6RHNSckpLRUppUWFwMkV5cmtiUU1YTDFQX21RaG83Mk1oaFZkaXdEeXFBX21mMlFtaDhBWjJETFpNV2gtNzJFTUlCbS1QUlM4NHFv?oc=5
 
-## 日銀 金融政策 株式市場（5件）
+## 日本株 下落 要因（3件）
 
-- **Ｎｅｗｓモーニングサテライト(テレ東、2026/12/14 05:45 OA)の番組情報ページ - tv-tokyo.co.jp** _(tv-tokyo.co.jp)_
-  https://news.google.com/rss/articles/CBMijwFBVV95cUxNUlVfX1pVTE83Y2RwZ0dKQlRQT2FfX3lzTXFtakR6Uml5dV84SDlOeXVCUm43VWNJUzZlWktNRDYyRFZaNUxvd2VBRzF2ZXpwSWc1SHNUN1loN1ozZ3R1MnVSVFhiQ0RhRlhwOVdVUHZZQ09HWWtVVjd2dGl6b3ZoN1VDUXQ2Mm9tV2RCUUh3VQ?oc=5
-- **レッドからブルーの衝撃 米中間選挙を受け円相場は？ - 毎日新聞** _(毎日新聞)_
-  https://news.google.com/rss/articles/CBMif0FVX3lxTFBha0NhMm9Ib0JhT0x2TF8yclZmT210U2x5WE5oMlZIVmM4em9QYkFkRXphNnJfVVpBZU5NT29nWnhqT1NvcmliOEFSOE1TRkQ1b0cyQkk2dVBUWlZtVF9tS01TeUJoZE16Qm5tQ3Rza200NExoVGl6NHhlOC1YRUU?oc=5
-- **政策金利は1.25%から1.5%へ？12月の日銀会合で利上げなら株・住宅ローン・不動産株はどう動くか。植田総裁の「次回会合を含めて」発言の読み方｜日本個別株デューデリジェンスセンター - note** _(note)_
-  https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ycjNEdlRTLWQyVnRhZ3pkdFYxc3dyNmdSci03XzFad3BCNGV0SVhJWlRrbmF3dVpScG9TSllJdm9CQnE1N2plY09YN3NCVEJOR1p0N3FDSnpsbjQ?oc=5
-- **国の借金はどこまでセーフ？仏・米の財政不安の日本への影響は？元日銀審議委員・野口旭氏と元諮問会議民間議員・中空麻奈氏が徹底討論！【債務問題対談・前編】 | 総予測2027 - ダイヤモンド・オンライン** _(ダイヤモンド・オンライン)_
-  https://news.google.com/rss/articles/CBMiTEFVX3lxTFB2YldIM2RtSFZ6NzlLc3dKejhPeFpLdVVlTDJJd0RQelFQdndRTlBZOXdlWUluUG4ybjc4S2RTY3RUcmZhcVNHdV94QVc?oc=5
-- **日本株は価値の宝庫、東京海上とセブン&アイに注目 - バロンズ・ダイジェスト** _(バロンズ・ダイジェスト)_
-  https://news.google.com/rss/articles/CBMiTkFVX3lxTE1RR0JuekRLeVhmYXAyVThTdHpJUS1GaV90TzVILV95a214aGNtZWxjVzJUNEZNOE1xV1FLYlhYd1ByVlJNTGhfeWMya0x6Zw?oc=5
+- **一時3500ドル割れまで暴落した金は本当に上昇するのか - 四季報オンライン** _(四季報オンライン)_
+  https://news.google.com/rss/articles/CBMiV0FVX3lxTE5FNHNJNFNyVkJEOXFzZjdWQ1l6cXFhQ25ReDZRY0MzRWRnQmVrU1B5UGFmWWU4Ry1iZnVuY3E5ZHNneGdhYmllZl92ZzhIN3hwQUsyRTkzaw?oc=5
+- **ビットコイン週間22％安、米中間選挙後の値動きは2018年と酷似＝DWF Labsレポート - CoinPost** _(CoinPost)_
+  https://news.google.com/rss/articles/CBMiQ0FVX3lxTFA0OUc0bC1TNkxMeVR5RUlpd2pOLXRLM3dtYl9Lc0k1TUJjT2hmdTI1NWkycG5FaWxZMS1UamN4cnFNWTg?oc=5
+- **今日の株式見通し＝6万円挟みもみ合い、半導体関連株安が重し 下値では押し目買いも | ロイター - Reuters** _(Reuters)_
+  https://news.google.com/rss/articles/CBMikAFBVV95cUxNM3JRMnN6TmJZSGxVSVdCMEZOZmlRZlFwMWw2RXhVNUdzMXY1VFJTNi05RUVmOUVIdUttdk1SNk9GV1dXOWlrSW5KMkZKWW54bHk4Z2JKNWswYnZDN1pveVBVa2JoWVNpMHh4ank1aktRMGJKQmhPdk5adTBVWlhFSVhBTmRxSnRhVFptLWxuSC0?oc=5
 
-## 円相場 日本株（3件）
+## 日銀 金融政策 株式市場（6件）
 
-- **円相場4カ月ぶり161円台 ドル1強、日米「利上げ比べ」が焦点 - 日本経済新聞** _(日本経済新聞)_
-  https://news.google.com/rss/articles/CBMibEFVX3lxTE5YUnp6Y2ZNSWZxOXVvUk5ORTdWSTA1NVpKUUtMeFpaTzJ2RktZQlh6aWt6NWlKRWRkYVU2cUs0UHc0RGZ3aGhYWEtvUnNleFRSenVTRGpSaTYybzdfQi14QWxIRTBhcTdqTDFEUw?oc=5
-- **野村HD奥田CEOが占う27年日経平均高値「7万6000円」の重要条件と、警戒すべきAI相場の「逆回転リスク」 | 総予測2027 - ダイヤモンド・オンライン** _(ダイヤモンド・オンライン)_
-  https://news.google.com/rss/articles/CBMiTEFVX3lxTE5CcnFlSUJzT2t0bGZlRUt5dlpsblNyangxUTExZWMzSGNtTUttT1R0bTVDTV9ZMTU5STdMZjNtM0p6MlNpOHctV29EYlc?oc=5
-- **視る日経！ニュースNEXT▼米国株２３時間取引スタート！「眠らない市場」の行方 - テレビ東京** _(テレビ東京)_
-  https://news.google.com/rss/articles/CBMikgFBVV95cUxPT2lvclB5XzQ3bE9KNGw5MzB5Y2dWSnpfMENRUHJWUFphVnhQWm1MN2toQmNWTGVudjgtODAwc2lWc2JjaTVLMk1iU1ZiZ1NCaktRSGtUeGZwS0tITDVDS2VZOVA0TVlhZnUyNjBRdTR0U2FKVUxtakpuRV96VDkxLVRLMTY1NUV0a3J0YUd2LVNLUQ?oc=5
+- **日米景況感、明暗分かれる サプライズ指数の格差で金融政策に影響も - 日本経済新聞** _(日本経済新聞)_
+  https://news.google.com/rss/articles/CBMibEFVX3lxTFBxWmtia0s5Ym5FZWJiTWszWmtnOGVsS0RLcGdlYVdTUklUcG5YQUJJY19McGM5SHRGbmhUMjNZMXJobS1OM21hY2p1S1IwX3NGS2xJMVAzQ1d0TW9EclBQWFplUFVId3BNX0tNWA?oc=5
+- **Ｎｅｗｓモーニングサテライト【2026年の新興国株式市場をどう捉えるか？】(テレ東、2026/12/8 05:45 OA)の番組情報ページ - テレビ東京** _(テレビ東京)_
+  https://news.google.com/rss/articles/CBMijwFBVV95cUxQUklhMjI1SnNSWU1FaUFRT2J1T2hQQW14aHlINnkwRlpSdG5WTzFYRFVBdnlYRV9hVHpETkR3UmZpaFRIdDVxMTE3REFJSzdGb0QwVGRkaXNabDdfd195QjdFWTlFMlpzTnoyWVFfX3NsNlg0RlMwdkw5cjZlTGprYVNwYTBkWE0wZm9RQUtqVQ?oc=5
+- **日銀、12月会合で1.5％へ利上げの公算 政府も容認姿勢＝関係筋 | ロイター - Reuters** _(Reuters)_
+  https://news.google.com/rss/articles/CBMifkFVX3lxTE1QZDFSY0czX0ZQd3RTZEdhSXJPb2pzZXVTOS1nbmJCckNoOTFZVjR0bU5JTEZVckdrVm83cmVoRXV0ejBCLU8wNlNTaF9lZ2ZuckF4ZDREZHpXbVZiRGZWMGlqeXI2ZWpZZEV6emtkUDJVd011Mk85c1o2eDExUQ?oc=5
+- **【ドル円見通し総まとめ】2027年は円安加速か、円高転換か？3人のプロの相場観を徹底比較 2026年12月7日 - 外為どっとコム** _(外為どっとコム)_
+  https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4XzJRQUwzR3BPSUVyVmFLN3Q2NWV3RG9HSTZHY2dxeWF0V3M4T2RZWjJOLVJ0M0hIRDVmd3lZekhZOVA2UldBRG5yMEpLTUl5bFV0UV9lVG1fSkstQzVWRl9lQQ?oc=5
+- **政策金利「1.25％」なら日本株はどうなる？ 「利上げ＝株価下落」と思っていましたが、逆に追い風になる業種もあるのでしょうか？ 株価上昇が期待されるセクターと注意すべき業種を解説（ファイナンシャルフィールド） - Yahoo!ニュース** _(Yahoo!ニュース)_
+  https://news.google.com/rss/articles/CBMif0FVX3lxTFA1RzlPUTBBZmVPVExjTVJ5d0F0eDZqR2t1V3lha1dOSmwyemlKcGNzQmdkM3VaV1N0YzlNcy0tVWRobzRpTFBJcXFJUU1pcGM0aG5Yam1rRENCX3B5X1VqZ3pIQ1pXMWdRU1dUdThleWRzMEl6R3JiOXJkekVZTHM?oc=5
+- **【日米同時利上げの可能性】日銀１．５０％への引き上げ観測、円相場・銀行株・住宅ローンはどう変わる - https://kabu-ir.com/** _(https://kabu-ir.com/)_
+  https://news.google.com/rss/articles/CBMiVEFVX3lxTE1PXzBaakNWcjd2OWQyenEtTUZFVVRQTS1fR20wTmw1SGtCN1pLLVJzSUw4MkhzTTI2aGgwMmhSclhEdW4tWlY3ZnozdlRvbzFmWGl5dg?oc=5
+
+## 円相場 日本株（4件）
+
+- **【今日のドル円】昨日の振り返りと今日のドル円相場見通し「欧米株安・日銀利上げ観測で円買い一巡後、160円の大台攻防へ」 2026年12月8日 - 外為どっとコム** _(外為どっとコム)_
+  https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LWFFHbzd2Qzl1Tm5wNDlyTHhCQm5BZG53elRCd2NKQlRlcklBbHB2TmUxRHd6ZXllb1pyTk1PajBndkxkNUI0QVl4enlPUVYyek9kWGotWEtKb1gzWVVzWmIzTQ?oc=5
+- **「株式」ADR日本株ランキング～全般売り優勢、シカゴは大阪日中比495円安の59065円 - 株探** _(株探)_
+  https://news.google.com/rss/articles/CBMiYEFVX3lxTE9maUI2ek85Q3d0WG85QkdTYVdoVS15VlZxZUdGV1JYS0d2ZXFsWFZPMHNfUjRTN2k0VmQ1TDQ5RlFoQUV0bFZodWh2OE5GZGFHeE1GRlJLQXRkbzNGZUNENg?oc=5
+- **シカゴ日本株先物概況・7日 日経平均先物は1085円安の5万9065円 - 日本経済新聞** _(日本経済新聞)_
+  https://news.google.com/rss/articles/CBMibEFVX3lxTE5iaUZrdUZsTFg3SlhzQTJPWWgyRFFUV3JLN0NzblVuR3BudWVMR3NnTVZ0VnRVejRTR3QzR0hrVzhzTEctelhRZ1RoUVhKUDFwWWYzSVJEd09iYVZMYTdMRFZtTWNOeU14NTMtOA?oc=5
+- **7日は日米の主要株価指数が下落。ドル円は小幅に下落 - FOREX.com** _(FOREX.com)_
+  https://news.google.com/rss/articles/CBMiggFBVV95cUxQTXdEamVKWlB3aWNjbGVCSFFGb19NZmgzUEVkN1lpcmc2LWJDLUlmSjZ6dllNV21XVWlYbVpxb0lfSWhZR2pNb2VpUlFxWGtPaHYySVpDN3JUTU44dlBsM2d2MDVCN1lUMDQwSXpGLWNsYmFPVW5ycm1ENDJGallMSU9B?oc=5
